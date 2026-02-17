@@ -1,0 +1,79 @@
+
+
+Que: Which is smallest unit of data in a Computer ?
+A. Gigabyte
+B. Bit
+C. Byte
+D. Terabyte
+Correct Answer: B
+
+Que: Which of the following is Not an antivirus software ?
+A. Avast
+B. Linux
+C. Norton
+D. Kaspersky
+Correct Answer: B
+
+Que: Which of the computer is considered as the brain of the computer ?
+A. Memory Unit
+B. Input Unit
+C. CPU
+D. Output Unit
+Correct Answer: C
+
+Que: What is the full form of URL ?
+A. Undistributed Resource Locator
+B. Unified Resource Locator
+C. Uniform Resource Locator
+D. Uniform Region Locator
+Correct Answer: C
+
+Que: Which of the following is an input device of computer ?
+A. Speaker
+B. Printer
+C. Scanner
+D. Monitor
+Correct Answer: C
+
+Que: Which of the following is not a portable device ?
+A. iPods
+B. Laptops
+C. Desktop Computers
+D. Thumb Drives
+Correct Answer: C
+
+Que: What is the full form of RAM ?
+A. Random Access Memory
+B. Repeated Accesss Memory
+C. Rapid Access Memory
+D. Regular Access Memory
+Correct Answer: A
+
+Que: Python is a ______.
+A. High Level Language
+B. Assembly Language
+C. Low Level Language
+D. Machine Language
+Correct Answer: A
+
+Que: Linux is ______.
+A. an interpreter
+B. an Opreating System
+C. an Assembly Language
+D. a High Level Language
+Correct Answer: B
+
+Que: In Which year did the Javascript programming language come into existance ?
+A. 2000
+B. 1990
+C. 1995
+D. 1999
+Correct Answer: C
+
+Que: QUE
+A. A
+B. B
+C. C
+D. D
+Correct Answer: B
+

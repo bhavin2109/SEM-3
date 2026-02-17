@@ -1,0 +1,16 @@
+ Student ID: 16
+ Student Name: bhavin
+ Student Course: bca
+
+ Student ID: 9
+ Student Name: vishnu
+ Student Course: bca
+
+ Student ID: 24
+ Student Name: yash
+ Student Course: bca
+
+ Student ID: 15
+ Student Name: YASH
+ Student Course: BCA
+

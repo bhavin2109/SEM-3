@@ -1,0 +1,3 @@
+Student ID: 16, Score: 8
+Student ID: 24, Score: 7
+Student ID: 15, Score: 2
